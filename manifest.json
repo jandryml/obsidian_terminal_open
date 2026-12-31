@@ -1,0 +1,9 @@
+{
+  "id": "open-terminal",
+  "name": "Open Terminal",
+  "version": "1.1.0",
+  "minAppVersion": "1.16.2",
+  "description": "Open the system default terminal in the vault root from a ribbon button. Linux only.",
+  "author": "Jan Dryml",
+  "isDesktopOnly": true
+}

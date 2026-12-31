@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Vault Terminal
+Comment=Opens the default terminal in the Obsidian vault
+# The link (%u) is deliberately ignored, so a link can never pass in a command or path.
+Exec=sh -c "cd '/path/to/vault' && exec x-terminal-emulator" vault-terminal %u
+Icon=utilities-terminal
+Terminal=false
+NoDisplay=true
+MimeType=x-scheme-handler/vault-terminal;
